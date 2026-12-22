@@ -1,0 +1,9 @@
+TOOR7 W1   22 Dec 2026   Toor7 with Pixipogo in a web page (from Toor7 F4, OLLX 14). Pion & Claude
+  The same 51 modules as on Fedora; the page (page.html, glue.c) is the window: picture, finger, mouse, keys, sound, files, clock, battery.
+  Plat7    browser edition
+  Motor2   Run comes back; the page calls Turn for every picture
+  Scr2     the colours of the programs: red and blue were changed on F4 and on Toor7-85 (CATCH, TOUCH, BOUNCE); Sw puts them right
+  Nora50   where she cannot connect by herself she asks the browser; it gives her only the sites that allow it (CORS)
+  Desk6    the third tab of THE COURT is WEB; without INSTALL and BYZ7
+  Pan7A, Kern7A, Srv7A   say that a page has no net and no server of its own
+  Files stay in the browser of the visitor (IndexedDB "toor7-w1").
